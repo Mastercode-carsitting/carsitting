@@ -14,7 +14,7 @@ const other = lang === 'fr' ? 'en' : 'fr';
     <div class="flex items-center gap-4 sm:gap-6 xl:gap-10">
       {ui.nav.map(({ key, label }) => {
         const href = path(key, lang);
-        return <a href={href} class="nav-link hidden lg:inline" aria-current={p === norm(href) ? 'page' : undefined}>{label}</a>;
+        return <a href={href} class="nav-link hidden xl:inline" aria-current={p === norm(href) ? 'page' : undefined}>{label}</a>;
       })}
       <a href={path('quote', lang)} class="btn-primary hidden !px-5 !py-2.5 !text-[11px] !tracking-[0.2em] sm:inline-flex" aria-current={p === norm(path('quote', lang)) ? 'page' : undefined}>{ui.quoteCta}</a>
       <div class="lang-switch hidden sm:flex" role="group" aria-label={ui.language}>
@@ -22,7 +22,7 @@ const other = lang === 'fr' ? 'en' : 'fr';
         <span aria-hidden="true">/</span>
         <a href={alt[other]} hreflang={other} lang={other} data-lang-switch={other} title={ui.switchTo}>{other.toUpperCase()}</a>
       </div>
-      <button type="button" data-menu-toggle class="menu-toggle lg:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label={ui.openMenu} data-label-open={ui.openMenu} data-label-close={ui.closeMenu}>
+      <button type="button" data-menu-toggle class="menu-toggle xl:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label={ui.openMenu} data-label-open={ui.openMenu} data-label-close={ui.closeMenu}>
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
       </button>

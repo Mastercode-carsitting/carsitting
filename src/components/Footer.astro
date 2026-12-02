@@ -17,7 +17,6 @@ const year = new Date().getFullYear();
           <li><a href={path('home', lang)} class="footer-link">{ui.home}</a></li>
           {ui.nav.map(({ key, label }) => <li><a href={path(key, lang)} class="footer-link first-letter:uppercase">{label}</a></li>)}
           <li><a href={path('quote', lang)} class="footer-link">{ui.quote}</a></li>
-          <li><a href={path('recruit', lang)} class="footer-link">{ui.recruit}</a></li>
         </ul>
       </nav>
       <div class="md:col-span-4">
