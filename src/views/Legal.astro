@@ -123,7 +123,7 @@ const copy = {
     <div class="mx-auto grid max-w-6xl gap-12 lg:grid-cols-12 lg:gap-16">
       {/* Sommaire : visible à partir de 1024 px, il reste à l'écran pendant la lecture. */}
       <nav class="hidden lg:col-span-3 lg:block" aria-label={copy.toc}>
-        <div class="sticky top-32">
+        <div class="sticky top-32 max-h-[calc(100vh-9rem)] overflow-y-auto overscroll-contain pr-3 [scrollbar-width:thin] [scrollbar-color:rgb(169_139_84/0.5)_transparent]">
           <p class="label mb-6">{copy.toc}</p>
           <ol class="space-y-4 border-l border-or/35 pl-6">
             {copy.sections.map(([n, title], i) => (

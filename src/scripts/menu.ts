@@ -54,6 +54,6 @@ export function initMenu() {
   // Après navigation : nouveau panneau (fermé), liens à jour. Passage en grand écran : on referme.
   document.addEventListener('astro:after-swap', () => { setScrollLock(false); setOpen(false, { restoreFocus: false }); });
   document.addEventListener('astro:page-load', () => { markCurrent(); syncLangSwitch(); });
-  matchMedia('(min-width: 1024px)').addEventListener('change', (e) => e.matches && setOpen(false, { restoreFocus: false }));
+  matchMedia('(min-width: 1280px)').addEventListener('change', (e) => e.matches && setOpen(false, { restoreFocus: false }));
   markCurrent();
 }
